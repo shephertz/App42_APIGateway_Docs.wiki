@@ -34,4 +34,4 @@ public class MyAPI implements Executor {
 ````
 
 
-Once you have written your logic, you can create jar of this project and deploy it on gateway. You can create jar file using any java jar utility or running maven command (ant jar) from root of this project folder. You can deply this created jar from logging to Gateway console as shown below.
+Once you have written your logic, you can create jar of this project and deploy it on gateway. You can create jar file using any java jar utility or running maven command (ant jar) from root of this project folder. You can deply this created jar from logging to Gateway console as shown here.
