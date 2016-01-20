@@ -1,5 +1,5 @@
 
-# Basin Concepts
+# Basic Concepts
 
 API gateway is simplified solution for developing, managing and deploying APIs for your enterprise. API Gateway allows you to create an API on the fly with services wrapped around like Authentication, Authorization, Security, Analytics, Provisioning, Orchestration, Mediation, Auditing and client SDK generation.
 
@@ -62,7 +62,7 @@ Once you got the access token, you can pass this in your API call to App42 API g
 
 Policy helps you impose certain business rules on your API. For example, you wan to block all the traffic coming from certain IP, or you want to allow burst limit on your API call to be set 10 Request/Sec. Below are the parameters on which traffic policy can be applied.
 
-Burst Limit : ALlowed peak request/sec on your API. If you set the value 10, it will only server 10 request per second API calls. 11th onward calls received in the same window of time will be dropped by the server. (Default Value : -1 (No limit at all))
+Burst Limit : Allowed peak request/sec on your API. If you set the value 10, it will only server 10 request per second API calls. 11th onward calls received in the same window of time will be dropped by the server. (Default Value : -1 (No limit at all))
 
 Allowed Request Time : Maximum allowed request time for API. Request taking more time will be cancelled by Gateway and error response  would be send to client. (Default Value : 10 Seconds) 
 
