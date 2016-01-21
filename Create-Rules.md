@@ -1,6 +1,6 @@
 ## Rules
 
-Before creating a rule, you need to upload jar from __Rules > Upload Jar__. Choose the jar and click on __Upload__.(To create Rules Jar [Refer Writing Rules )](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Basic-Concepts#rules).
+Before creating a rule, you need to upload jar from __Rules > Upload Jar__. Choose the jar and click on __Upload__.(To create Rules Jar [Refer Writing Rules )](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Writing-Rules).
 
 ![UploadJar](https://github.com/shephertz/App42_APIGateway_Docs/blob/master/Screenshots/UploadJar.png) 
 
