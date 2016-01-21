@@ -55,7 +55,7 @@ For Authorization Code Grant Type, you have to first get the authorization code 
 
 Once you got the access token, you can pass this in your API call to App42 API gateway for authentication. API gateway will do all the validation and authentication on it and allow the API call if it is valid access token.
 
-<See here for step by step guide to get the access token>
+See [here](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Setting-OAuth-Type-Authentication) for step by step guide to get the access token.
 
 
 
