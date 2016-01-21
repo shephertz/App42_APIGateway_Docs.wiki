@@ -5,18 +5,17 @@ API gateway is simplified solution for developing, managing and deploying APIs f
 
 ## API Type
 
-With App42 API Gateway you can create different type of APIs. Following points will explain these types in details.
+With App42 API Gateway you can create different type of APIs. Following points will explain these types in details.[See Here for Creating API](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Create-API)
 
 ### Proxy Type
 
 If you have any internal API running inside your organization or any other backend server, you can configure Proxy API for the same. Here API Gateway will sit between your backend API/internal API and your end user and will provide all the configured services of API Gateway. Client will call the end point of API Gateway without knowing any internal details of your backend/internal API. Once API Gateway will receive request, it will validate the request against all configured Rules and Policy applied (For Example, Checking Authentication). If request is validated, Gateway Server will make a call to your internal API on behalf of your client and send the received response back to client.
-[See Here for Creating Proxy Type API](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Getting-started-with-API-Gateway-Management-console#create-api)
+
 
 
 ### JAVA API Type
 
 If you want to make your own API by writing the code, you can use this type of API. This API can be created by passing your Java Code inside a JAR File to API Gateway. You can write your business logic inside the Java source by implementing com.shephertz.app42.paas.customcode.Executor interface. After creating this type of API, it will get deployed on API gateway as an HTTP End Point and  can be accessed from your client. When client will make a call to this API, API gateway will first validate the request against all your configured rules and Policies. If request is validated, API Gateway will invoke JAVA method and will return the response received from the method to client.
-[See Here for Creating JAVA Type API](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Getting-started-with-API-Gateway-Management-console#create-api)
 
 ### Database Connector Type
 
@@ -32,12 +31,12 @@ SOAP API Type is similar to Proxy type. This will accept WSDL URL of your intern
 ## IAM
 
 IAM (Identity Access Management) is logically a subscriber of your API which will be uniquely identified through its IAM credentials. These credentials will be passed while making an API. API Gateway will use these credentials to identify the caller and will validate the request accordingly. IAM credentials include API Key , Secret Key and redirection URL.
-[See Here for Creating IAM](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Getting-started-with-API-Gateway-Management-console#iam)
+[See Here for Creating IAM](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Create-IAM)
 
 
 ## Policies
 
-API Policies can be used to apply certain set of behavioural configurations on your APIs. These policies include mainly Authentication and Traffic type of policy and are explained below.[See Here for Creating Policy](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Getting-started-with-API-Gateway-Management-console#policy)
+API Policies can be used to apply certain set of behavioural configurations on your APIs. These policies include mainly Authentication and Traffic type of policy and are explained below.[See Here for Creating Policy](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Create-Policy)
 
 ### Authentication Policy
 
@@ -77,7 +76,7 @@ Request Size : Allowed maximum request size on API. (Default Value : -1 (No Limi
 
 ## Rules
 
-Rules can be used to do pre process or post process on your API. For example, you want to validate the input coming from Android devices(Client) before sending it to your API for processing. Or, you want to convert the format of response received from your API before sending it to Android devices (Client). [See here for creating rules](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Getting-started-with-API-Gateway-Management-console#rules)
+Rules can be used to do pre process or post process on your API. For example, you want to validate the input coming from Android devices(Client) before sending it to your API for processing. Or, you want to convert the format of response received from your API before sending it to Android devices (Client). [See here for creating rules](https://github.com/shephertz/App42_APIGateway_Docs/wiki/Create-Rules)
 
 ### Pre Rules
 
