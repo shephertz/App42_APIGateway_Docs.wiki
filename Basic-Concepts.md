@@ -10,7 +10,8 @@ With App42 API Gateway you can create different type of APIs. Following points w
 ### Proxy Type
 
 If you have any internal API running inside your organization or any other backend server, you can configure Proxy API for the same. Here API Gateway will sit between your backend API/internal API and your end user and will provide all the configured services of API Gateway. Client will call the end point of API Gateway without knowing any internal details of your backend/internal API. Once API Gateway will receive request, it will validate the request against all configured Rules and Policy applied (For Example, Checking Authentication). If request is validated, Gateway Server will make a call to your internal API on behalf of your client and send the received response back to client.
-<See Here for Creating JAVA Type API>
+<See Here for Creating Proxy Type API>
+
 
 ### JAVA API Type
 
