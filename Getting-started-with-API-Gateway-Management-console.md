@@ -44,7 +44,7 @@ Navigate to __APIs> Settings__ to edit the settings of your API as shown below:
 
 ![SettingsAPI](https://github.com/shephertz/App42_APIGateway_Docs/blob/master/Screenshots/APISettings.png)
  
-Select your API , enable its State (if not enabled), enable Authentication and Select Authentication Policy. (To create Policy [Refer Policy Section )] (https://github.com/shephertz/App42_APIGateway_Docs/wiki/Basic-Concepts#policies)
+Select your API , enable its State (if not enabled), enable Authentication and Select Authentication Policy. (To create Policy [Refer Policy Section )] (https://github.com/shephertz/App42_APIGateway_Docs/wiki/Getting-started-with-API-Gateway-Management-console#policy)
 
 
 ## Policy
