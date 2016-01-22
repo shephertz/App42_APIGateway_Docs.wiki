@@ -26,7 +26,7 @@ Manage section will show you all your created API’s with their details.
 ![ManageAPI](https://github.com/shephertz/App42_APIGateway_Docs/blob/master/Screenshots/ManageAPI.png)
  
 
-## How to create a Jar API?
+## How to create a JAVA API?
 
 Select API Type as __JAR__ and click on __Create__.
  
